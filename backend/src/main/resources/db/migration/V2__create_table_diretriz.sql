@@ -1,0 +1,11 @@
+CREATE SEQUENCE SEQ_DIRETRIZ START WITH 1 INCREMENT BY 1;
+
+CREATE TABLE TB_GAB_DIRETRIZ (
+    id_diretriz NUMBER(19, 0) NOT NULL,
+    titulo VARCHAR2(255) NOT NULL,
+    diretriz VARCHAR2(1000) NOT NULL,
+    data_publicacao DATE,
+    data_encerramento DATE,
+    id_lider VARCHAR2(255),
+    CONSTRAINT PK_DIRETRIZ PRIMARY KEY (id_diretriz)
+);
